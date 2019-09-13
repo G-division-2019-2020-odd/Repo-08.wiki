@@ -1,8 +1,9 @@
 
  #   Plastic      WRAPPING
-   			#WHAT IS PLASTIC WRAPPING?
+       WHAT IS PLASTIC WRAPPING?
         PLASTIC WRAPPING MEANS COVERING ANY PRODUCT WITH PLASTIC WRAP.PLASTIC WRAP IS A THIN PLASTIC FILM TYPICALY USED TO COVER PRODUCTS. COMMON PLASTIC WRAP IS ROUGHLY 0.0005 INCHES THICK. THE WRAPPER CAN EITHER BE CLEAR OR PRINTED. THEY FORM AROUND A COVER WHICH CAN BE SEALED BY HEATING. HEAT CAN BE USED BY ANY SOURCE LIKE HEAT GUN OR A HEAT SHRINK TUN
 
+   	
 # USAGE OF MACHINE
 plastic wrap can be supplied in several forms. Flat roll stock can be wrapped around a product, often with heat sealing to tack the film together. Centrefold film is supplied on a roll with the plastic pre-folded in half, product is placed in the centre portion, the remaining three edges are sealed to form a bag, and the package then heated which causes the bag to shrink and conform to the product. Pre-formed plastic bags have one end open, the product is placed in the bag, sealed, and sent for heat shrinking.
                            Plastic wrap can be used to wrap buildings. It can wrap roofs after hurricanes, earthquakes, tornadoes and other disasters. plastic wrap can be used for environmental containments to facilitate safe removal of asbestos, lead and other hazards.
@@ -84,6 +85,7 @@ Industrial plastic Wrap- Industrial and Marine shrink wrap is often very thick h
 
 
 Single Wound Plastic Wrap– Single wound shrink wrap is an industry term that means a lay flat shrink wrap. It is simply wound onto the roll flat instead of centrefold. Single wound PVC and Polyolefin shrink wrap are very difficult to find these days. Most packaging machines are made for centrefold PVC or Polyolefin shrink wrap. One of the most common single wound shrink wraps is a Polyethylene single wound shrink wrap. Single wound polyethylene rolls are very commonly used with high-speed shrink bundlers for packaging water and a variety of other liquids.
+
 
 
 
