@@ -2,6 +2,11 @@
  #   Plastic      WRAPPING
 *  What is PLASTIC WRAPPING 
  PLASTIC WRAPPING MEANS COVERING ANY PRODUCT WITH PLASTIC WRAP.PLASTIC WRAP IS A THIN PLASTIC FILM TYPICALY USED TO COVER PRODUCTS. COMMON PLASTIC WRAP IS ROUGHLY 0.0005 INCHES THICK. THE WRAPPER CAN EITHER BE CLEAR OR PRINTED. THEY FORM AROUND A COVER WHICH CAN BE SEALED BY HEATING. HEAT CAN BE USED BY ANY SOURCE LIKE HEAT GUNOR A HEAT SHRINK TUN
+
+
+ |Sl. No.|Components or Parts used|Mechanism/working Principle Identified |Links |
+	 |Electronics| Mechanical |
+ |1-----|------------|------------|-------------------------------------- |------|
      
    	
 # USAGE OF MACHINE
@@ -70,20 +75,25 @@ Centrefold Plastic Wrap– One of the most common types of shrink wrap for retai
  
 # Plastic Sleeves
 Another very common type of shrink wrap for retail packaging. Shrink sleeves are often printed on and placed over bottles to brand products. Shrink sleeves often have a lower maximum shrink rate to keep from distorting printing. Preparing plates and design mock-ups can often be extensive as well as meeting required product minimums. 
+ ![](https://tse1.mm.bing.net/th?id=OIP.Hd5RIqHXPr__DTUqtTzu5QHaFo&pid=Api&P=0&w=215&h=165)
+
  
 # Plastic Tubing– 
 The main difference between shrink tubing and shrink sleeves is shrink tubing is often on a continuous roll. Shrink sleeves are pre-cut to fit the product being packaged. Shrink tubing is often made from PVC of Polyethylene. Tubing made from PVC is often used for retail packaging longer objects, while polyethylene tubing is often used for packaging cases of liquids and canned products.
 Another common use for shrink tubing is electrical shrink tubing. It is often made from a seamless, very thick polyolefin. Electrical shrink tubing is not commonly used in packaging so we will not go into much detail. Some great sources for electrical shrink tubing are Grainger and more locally Autozone.
+![](https://tse2.mm.bing.net/th?id=OIP.Xrljgaqr13oBAZkd5gev3gHaHa&pid=Api&P=0&w=300&h=300)
 
  
  
 # Plastic Banding-
  Shrink banding is another form of tubing or sleeve except much smaller. Most people are familiar with shrink banding as a safety seal wrapped around over-the-counter medicines and toiletries. Shrink banding is often made from a PVC shrink wrap and requires a low shrink temperature. Shrink banding often comes with easy-to-open perforations. Most shrink banding is custom made to fit the specific bottle being packaged, but some companies do stock a lot of different banding sizes. A few companies to check out if interested in shrink banding are: 
+![](https://tse2.mm.bing.net/th?id=OIP.b2AFXm5j6dsiLOHwZJIFRgHaHa&pid=Api&P=0&w=300&h=300)
  
 
 Plastic Bags-
  Shrink bags are very easy to describe. They have three enclosed sides and one open side. Users insert a product inside the bag, seal the open end and apply heat. Shrink bags are most commonly available in PVC, but we offer PVC and food grade polyolefin shrink bags
- 
+ ![](https://tse1.mm.bing.net/th?id=OIP.5XE-Yq3a6Bu-bZpRsoattwHaFj&pid=Api&P=0&w=207&h=156)
+
 # Industrial plastic Wrap
 
 - Industrial and Marine shrink wrap is often very thick heat shrink wrap made to wrap large objects. One of the most common uses for industrial shrink wrap is the winterization of boats. Industrial shrink wrap can cover and protect boats and other objects during harsh winter months. Industrial shrink wrap is often made from Polyethylene or Polypropylene. Thicknesses often start at 6 Mils and go up to 20 Mils. Several online companies offer Industrial grade shrink wrap. Here are a couple of companies to check out if interested in industrial shrink wrap
