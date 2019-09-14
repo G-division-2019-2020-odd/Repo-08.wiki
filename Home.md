@@ -4,10 +4,7 @@
  PLASTIC WRAPPING MEANS COVERING ANY PRODUCT WITH PLASTIC WRAP.PLASTIC WRAP IS A THIN PLASTIC FILM TYPICALY USED TO COVER PRODUCTS. COMMON PLASTIC WRAP IS ROUGHLY 0.0005 INCHES THICK. THE WRAPPER CAN EITHER BE CLEAR OR PRINTED. THEY FORM AROUND A COVER WHICH CAN BE SEALED BY HEATING. HEAT CAN BE USED BY ANY SOURCE LIKE HEAT GUNOR A HEAT SHRINK TUN
 
 
- |Sl. No.|Components or Parts used|Mechanism/working Principle Identified |Links |
-	 |Electronics| Mechanical |
- |1-----|------------|------------|-------------------------------------- |------|
-     
+ 
    	
 # USAGE OF MACHINE
 plastic wrap can be supplied in several forms. Flat roll stock can be wrapped around a product, often with heat sealing to tack the film together. Centrefold film is supplied on a roll with the plastic pre-folded in half, product is placed in the centre portion, the remaining three edges are sealed to form a bag, and the package then heated which causes the bag to shrink and conform to the product. Pre-formed plastic bags have one end open, the product is placed in the bag, sealed, and sent for heat shrinking.
